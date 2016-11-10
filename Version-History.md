@@ -6,4 +6,7 @@
 | Oct-16-2016    | 4.4.25        | 2.24-full | 1.25.1  | Yes      | First OverlayFS       |
 | RW-Nov-02-2016 | 4.4.30        | 2.24      | 1.25.1  | No       | Rewrite Build Scripts |
 | Nov-04-2016    | 4.4.30        | 2.24-full | 1.25.1  | Yes      | Readds OverlayFS      |
-| Nov-??-2016    | 4.4.31        | 2.24-full | 1.25.1  | Yes      | Rewrite Init Scripts  |
+| RW-Nov-10-2016 | 4.4.31        | 2.24-full | 1.25.1  | Yes      | Rewrite Init Scripts  |
+| RW-Nov-??-2016 | 4.4.32        | 2.24-full | 1.25.1  | Yes      | Add Root User + Login |
+| Nov-??-2016    | 4.4.x         | 2.24-full | 1.25.1  | Yes      | Rewrite/Master Merge  |
+| ???-??-2016    | 4.x.x (LTS)   | 2.24-full | 1.25.1  | Yes      | New Applications      |
