@@ -1,0 +1,2 @@
+# Welcome to the AwlsomeLinux Wiki.
+In this wiki, it will have documentation for the various features of AwlsomeLinux such as the custom AwlsomeLinux Initialization, Overlay Management, and more. It will also contain a page for the sole purpose of Version History.
