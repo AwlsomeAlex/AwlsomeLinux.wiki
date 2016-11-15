@@ -12,3 +12,4 @@
 | Nov-??-2016    | 4.4.x         | 2.24-full | 1.25.1  | Yes      | Rewrite/Master Merge        |
 | ???-??-2016    | 4.x.x (LTS)   | 2.24-full | 1.25.1  | Yes      | New Applications            |
 | ???-??-2017    | 4.x.x (2xLTS) | 2.25-full | 1.25.x  | Yes      | AwlsomeLinux 1.0            |
+| Nov-??-2016-FE | 4.4.x         | 2.24-full | 1.25.1  | Yes      | Frankie Edition w/ Java     |
